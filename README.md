@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BioEthiShield
 
 This workspace contains a full-stack scaffold for BioEthiShield: a bioethics and biosafety assessment platform.
@@ -34,3 +35,6 @@ npm run dev
 Notes:
 - Many AI features, file parsers, and speech-to-text integrations are stubbed and need production integrations.
 - Use the provided models and routes as starting points.
+=======
+# BioEthiShield
+>>>>>>> 50399a83e869368741b55ff6def4ad1c514d9cdc
